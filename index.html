@@ -1,0 +1,2324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>استوديو محمد عثمان الإبداعي - Mohammed Othman Creative Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="assets/css/styles.css" rel="stylesheet" />
+  <style>
+    @font-face {
+      font-family: 'Air Arabia';
+      src: url('assets/fonts/alfont_com_AlFont_com_air-arabia-1.ttf') format('truetype');
+      font-weight: 300;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'Air Arabia';
+      src: url('assets/fonts/alfont_com_AlFont_com_air-arabia-2.ttf') format('truetype');
+      font-weight: 500;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'Air Arabia';
+      src: url('assets/fonts/alfont_com_AlFont_com_air-arabia-3-1.ttf') format('truetype');
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'Geometos';
+      src: url('assets/fonts/GeometosSoftBold.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'Geometos';
+      src: url('assets/fonts/Geometos.ttf') format('truetype');
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    :root {
+      --primary: #8f1939;
+      --primary-dark: #6d1330;
+      --gold: #8a8a8a;
+      --gold-light: #a0a0a0;
+      --accent: #a52048;
+      --white: #ffffff;
+      --light-bg: #f8f9fa;
+      --text-dark: #2a2a2a;
+      --text-light: #666666;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Air Arabia", sans-serif;
+      direction: rtl;
+      background-color: transparent;
+      color: var(--text-dark);
+      line-height: 1.8;
+      overflow-x: hidden;
+      padding-top: 80px;
+    }
+
+    /* HEADER */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 80px;
+      background-color: rgba(143, 25, 57, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .logo-section {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      gap: 1rem;
+    }
+
+    .logo-img {
+      height: 55px;
+      width: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .logo-section:hover .logo-img {
+      transform: scale(1.05);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.3;
+    }
+
+    .logo-text .studio-name {
+      font-family: 'Air Arabia', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--white);
+      white-space: nowrap;
+    }
+
+    .logo-text .studio-name-en {
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 768px) {
+      .logo-text .studio-name {
+        font-size: 1rem;
+      }
+
+      .logo-text .studio-name-en {
+        font-size: 0.65rem;
+      }
+
+      .logo-img {
+        height: 45px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .logo-text {
+        display: none;
+      }
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .separator {
+      width: 1px;
+      height: 30px;
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .language-selector {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      transition: background-color 0.3s;
+      color: white;
+    }
+
+    .language-selector:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .globe-icon {
+      width: 20px;
+      height: 20px;
+      fill: var(--gold);
+    }
+
+    .lang-text {
+      color: var(--gold);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .menu-toggle {
+      width: 30px;
+      height: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    .menu-toggle span {
+      width: 100%;
+      height: 3px;
+      background-color: var(--gold);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* VIDEO HERO SECTION */
+    .video-hero-section {
+      position: relative;
+      width: 100%;
+      height: calc(100vh - 80px);
+      overflow: hidden;
+      background: #000;
+    }
+
+    .video-container {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-video {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      transform: translate(-50%, -50%);
+      object-fit: cover;
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      margin-top: 0;
+      position: relative;
+      min-height: 100vh;
+      background: rgba(138, 138, 138, 0.85);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-bg-pattern {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image:
+        radial-gradient(circle at 20% 80%, rgba(201, 162, 39, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(201, 162, 39, 0.1) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .hero-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      color: white;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 0.5rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      font-family: "Readex Pro", sans-serif;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      font-size: 1.5rem;
+      color: #ffffff;
+      margin-bottom: 1.5rem;
+      font-weight: 500;
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      line-height: 2;
+      color: #ffffff;
+      margin-bottom: 2rem;
+    }
+
+    .hero-highlight {
+      font-size: 1rem;
+      color: #ffffff;
+      font-style: italic;
+      margin-bottom: 2rem;
+      padding-right: 1rem;
+      border-right: 3px solid var(--primary);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(143, 25, 57, 0.4);
+      background: var(--primary-dark);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: #ffffff;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 2px solid #ffffff;
+      transition: all 0.3s;
+    }
+
+    .btn-secondary:hover {
+      background: #ffffff;
+      color: var(--primary);
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-image-wrapper::before {
+      content: '';
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 100px;
+      height: 100px;
+      border: 3px solid var(--gold);
+      border-radius: 20px;
+      z-index: -1;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    /* STORY SECTION */
+    .story-section {
+      padding: 6rem 0;
+      background-color: rgba(248, 249, 250, 0.9);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .story-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238f1939' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .section-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: var(--gold);
+      padding: 0.5rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-family: "Readex Pro", sans-serif;
+    }
+
+    .section-subtitle {
+      font-size: 1.3rem;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .story-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .story-text-wrapper {
+      padding: 2rem;
+    }
+
+    .story-text {
+      font-size: 1.1rem;
+      line-height: 2.2;
+      color: var(--text-dark);
+      margin-bottom: 2rem;
+    }
+
+    .story-highlight-box {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 2rem;
+      border-radius: 15px;
+      margin-bottom: 2rem;
+    }
+
+    .story-highlight-box p {
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+
+    .story-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--primary);
+      color: var(--gold);
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .btn-dark:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #25D366;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      transform: translateY(-2px);
+    }
+
+    .story-image {
+      position: relative;
+    }
+
+    .story-image img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    }
+
+    /* CLIENTS SECTION */
+    .clients-section {
+      padding: 6rem 0;
+      background: linear-gradient(135deg, rgba(143, 25, 57, 0.9) 0%, rgba(165, 32, 72, 0.9) 100%);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .clients-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .clients-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      color: white;
+    }
+
+    .clients-header .section-title {
+      color: white;
+    }
+
+    .clients-header .section-subtitle {
+      color: var(--gold);
+    }
+
+    .clients-description {
+      max-width: 800px;
+      margin: 0 auto 3rem;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .clients-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .client-logo {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100px;
+      transition: all 0.3s;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .client-logo:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-5px);
+    }
+
+    .client-logo span {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9 text-align: center;
+    }
+
+    /* PACKAGES SECTION */
+    .packages-section {
+      padding: 6rem 0;
+      background: rgba(248, 249, 250, 0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .packages-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238f1939' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .packages-intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 4rem;
+    }
+
+    .packages-intro p {
+      font-size: 1.2rem;
+      color: var(--text-light);
+      line-height: 1.8;
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .package-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s;
+      position: relative;
+    }
+
+    .package-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    }
+
+    .package-card.featured {
+      border: 3px solid var(--gold);
+    }
+
+    .package-card.featured::before {
+      content: 'الأكثر طلباً';
+      position: absolute;
+      top: 20px;
+      left: -35px;
+      background: var(--gold);
+      color: var(--primary);
+      padding: 0.3rem 3rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      transform: rotate(-45deg);
+    }
+
+    .package-header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .package-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .package-icon i {
+      font-size: 1.5rem;
+      color: var(--primary);
+    }
+
+    .package-name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .package-name-en {
+      font-size: 0.9rem;
+      color: var(--gold);
+      font-weight: 400;
+    }
+
+    .package-target {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 0.5rem;
+    }
+
+    .package-body {
+      padding: 2rem;
+    }
+
+    .package-description {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #eee;
+    }
+
+    .package-features {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .package-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      padding: 0.5rem 0;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+    }
+
+    .package-features li i {
+      color: var(--gold);
+      margin-top: 0.3rem;
+    }
+
+    .package-duration {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-light);
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid #eee;
+    }
+
+    .package-duration i {
+      color: var(--gold);
+    }
+
+    .package-footer {
+      padding: 0 2rem 2rem;
+    }
+
+    .package-btn {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--primary);
+      padding: 1rem;
+      border: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .package-btn:hover {
+      transform: scale(1.02);
+      box-shadow: 0 5px 20px rgba(201, 162, 39, 0.3);
+    }
+
+    /* STATS SECTION */
+    .stats-section {
+      padding: 6rem 0;
+      background: linear-gradient(135deg, rgba(143, 25, 57, 0.9) 0%, rgba(109, 19, 48, 0.9) 100%);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stats-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .stats-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: radial-gradient(circle at 10% 90%, rgba(201, 162, 39, 0.1) 0%, transparent 40%);
+    }
+
+    .stats-header {
+      text-align: center;
+      margin-bottom: 4rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .stats-header .section-title {
+      color: white;
+    }
+
+    .stats-header p {
+      max-width: 800px;
+      margin: 1rem auto 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s;
+    }
+
+    .stat-card:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-5px);
+    }
+
+    .stat-icon {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .stat-icon i {
+      font-size: 1.5rem;
+      color: var(--primary);
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 0.95rem;
+    }
+
+    /* SERVICES SECTION */
+    .services-section {
+      padding: 6rem 0;
+      background: rgba(248, 249, 250, 0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .services-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238f1939' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .services-intro {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 4rem;
+    }
+
+    .services-intro p {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      line-height: 1.8;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 2rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s;
+      border: 1px solid transparent;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .service-number {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1.3rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .service-content h3 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .service-content p {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      line-height: 1.7;
+    }
+
+    /* CTA SECTION */
+    .cta-section {
+      padding: 6rem 0;
+      background: linear-gradient(135deg, rgba(143, 25, 57, 0.9) 0%, rgba(165, 32, 72, 0.9) 100%);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .cta-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-title {
+      font-size: 2.5rem;
+      color: white;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      font-family: "Readex Pro", sans-serif;
+    }
+
+    .cta-subtitle {
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-description {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* CONTACT MINI SECTION */
+    .contact-mini {
+      padding: 4rem 0;
+      background: rgba(248, 249, 250, 0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-mini::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238f1939' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .contact-card-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+
+    .contact-card-icon i {
+      font-size: 1.8rem;
+      color: var(--gold);
+    }
+
+    .contact-card h3 {
+      font-size: 1.3rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-card .btn-primary {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* FOOTER */
+    .footer {
+      background: rgba(109, 19, 48, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 4rem 0 2rem;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .footer-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-about h3 {
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .footer-about p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    .footer-links h4 {
+      font-size: 1.1rem;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.8rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .social-icon:hover {
+      background: var(--gold);
+      color: var(--primary);
+    }
+
+    .footer-bottom {
+      padding-top: 2rem;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 0.9rem;
+    }
+
+    /* FULLSCREEN MENU */
+    .fullscreen-menu {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: rgba(51, 51, 51, 0.98);
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .fullscreen-menu::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .fullscreen-menu.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .menu-close {
+      position: absolute;
+      top: 2rem;
+      left: 2rem;
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 30px;
+      padding: 0.5rem 1.5rem;
+      color: white;
+      font-size: 1.1rem;
+      font-family: "Readex Pro", sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      line-height: 1.5;
+      transition: all 0.3s;
+      z-index: 10;
+    }
+
+    .menu-close:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--primary);
+    }
+
+    .menu-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .menu-logo {
+      margin-bottom: 3rem;
+      transform: translateY(-30px);
+      opacity: 0;
+      transition: all 0.5s ease 0.1s;
+    }
+
+    .fullscreen-menu.active .menu-logo {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .menu-logo img {
+      height: 80px;
+      width: auto;
+    }
+
+    .menu-logo-text {
+      color: white;
+      font-family: "Readex Pro", sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 1rem;
+    }
+
+    .menu-logo-subtext {
+      color: var(--gold);
+      font-size: 0.9rem;
+    }
+
+    .menu-nav {
+      margin-bottom: 3rem;
+    }
+
+    .menu-nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem 2.5rem;
+    }
+
+    .menu-nav li {
+      transform: translateY(30px);
+      opacity: 0;
+      transition: all 0.4s ease;
+    }
+
+    .fullscreen-menu.active .menu-nav li {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .fullscreen-menu.active .menu-nav li:nth-child(1) {
+      transition-delay: 0.15s;
+    }
+
+    .fullscreen-menu.active .menu-nav li:nth-child(2) {
+      transition-delay: 0.2s;
+    }
+
+    .fullscreen-menu.active .menu-nav li:nth-child(3) {
+      transition-delay: 0.25s;
+    }
+
+    .fullscreen-menu.active .menu-nav li:nth-child(4) {
+      transition-delay: 0.3s;
+    }
+
+    .fullscreen-menu.active .menu-nav li:nth-child(5) {
+      transition-delay: 0.35s;
+    }
+
+    .fullscreen-menu.active .menu-nav li:nth-child(6) {
+      transition-delay: 0.4s;
+    }
+
+    .menu-nav a {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      font-size: 1.8rem;
+      font-weight: 600;
+      font-family: "Readex Pro", sans-serif;
+      padding: 0.5rem 2rem;
+      border-radius: 50px;
+      transition: all 0.3s;
+      position: relative;
+    }
+
+    .menu-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 3px;
+      background: var(--gold);
+      transition: width 0.3s;
+    }
+
+    .menu-nav a:hover::after,
+    .menu-nav a.active::after {
+      width: 60%;
+    }
+
+    .menu-nav a:hover,
+    .menu-nav a.active {
+      color: var(--gold);
+    }
+
+    .menu-social {
+      display: flex;
+      gap: 1.5rem;
+      transform: translateY(30px);
+      opacity: 0;
+      transition: all 0.5s ease 0.5s;
+    }
+
+    .fullscreen-menu.active .menu-social {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .menu-social a {
+      width: 50px;
+      height: 50px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .menu-social a:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--primary);
+      transform: translateY(-5px);
+    }
+
+    @media (max-width: 768px) {
+      .menu-nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .menu-nav a {
+        font-size: 1.4rem;
+      }
+
+      .menu-logo img {
+        height: 60px;
+      }
+
+      .menu-logo-text {
+        font-size: 1.2rem;
+      }
+
+      .menu-close {
+        top: 1.5rem;
+        left: 1.5rem;
+        font-size: 1rem;
+        padding: 0.4rem 1.2rem;
+      }
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 30px rgba(37, 211, 102, 0.5);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1200px) {
+      .packages-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 992px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-title {
+        font-size: 2.5rem;
+      }
+
+      .hero-highlight {
+        border-right: none;
+        border-bottom: 3px solid var(--gold);
+        padding-right: 0;
+        padding-bottom: 1rem;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .story-content {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .clients-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+
+      .clients-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-visual {
+        display: none;
+      }
+    }
+
+    /* LTR (English) Direction Styles */
+    [dir="ltr"] {
+      direction: ltr;
+      text-align: left;
+    }
+
+    [dir="ltr"] body {
+      direction: ltr;
+      font-family: 'Overcame', Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      letter-spacing: 0.02em;
+    }
+
+    [dir="ltr"] h1,
+    [dir="ltr"] h2,
+    [dir="ltr"] h3,
+    [dir="ltr"] h4,
+    [dir="ltr"] h5,
+    [dir="ltr"] h6,
+    [dir="ltr"] .hero-title,
+    [dir="ltr"] .section-title {
+      font-family: 'Overcame', Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    [dir="ltr"] p,
+    [dir="ltr"] span,
+    [dir="ltr"] a,
+    [dir="ltr"] .hero-subtitle,
+    [dir="ltr"] .section-subtitle {
+      font-family: 'Overcame', Arial, Helvetica, sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+
+    [dir="ltr"] .btn,
+    [dir="ltr"] button {
+      font-family: 'Overcame', Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    [dir="ltr"] .hero-content,
+    [dir="ltr"] .story-text,
+    [dir="ltr"] .section-header {
+      text-align: left;
+    }
+
+    [dir="ltr"] .hero-highlight {
+      border-right: none;
+      border-left: 3px solid var(--primary);
+      padding-right: 0;
+      padding-left: 1rem;
+    }
+
+    [dir="ltr"] .menu-close {
+      left: auto;
+      right: 2rem;
+    }
+
+    [dir="ltr"] .whatsapp-float {
+      left: auto;
+      right: 30px;
+    }
+
+    [dir="ltr"] .footer-about,
+    [dir="ltr"] .footer-links,
+    [dir="ltr"] .footer-contact {
+      text-align: left;
+    }
+
+    [dir="ltr"] .breadcrumb {
+      direction: ltr;
+    }
+
+    [dir="ltr"] .stat-card,
+    [dir="ltr"] .value-card,
+    [dir="ltr"] .service-card {
+      text-align: left;
+    }
+
+    @media (max-width: 992px) {
+      [dir="ltr"] .hero-highlight {
+        border-left: none;
+        border-bottom: 3px solid var(--primary);
+        padding-left: 0;
+        padding-bottom: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="logo-section">
+        <img src="assets/images/lo.png" alt="استوديو محمد عثمان الإبداعي" class="logo-img" />
+        <div class="logo-text">
+          <span class="studio-name" data-ar="استوديو محمد عثمان الإبداعي" data-en="Mohammed Othman">استوديو محمد عثمان
+            الإبداعي</span>
+          <span class="studio-name-en" data-ar="للحلول الإبداعية" data-en="Creative Studio">للحلول الإبداعية</span>
+        </div>
+      </a>
+
+      <div class="header-right">
+        <div class="separator"></div>
+        <div class="language-selector" id="langSelector">
+          <svg class="globe-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+          </svg>
+          <span class="lang-text" id="langText">EN</span>
+        </div>
+        <div class="separator"></div>
+        <button class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIDEO HERO SECTION -->
+  <section class="video-hero-section">
+    <div class="video-container">
+      <video class="hero-video" id="heroVideo" autoplay muted loop playsinline>
+        <source src="assets/videos/hero-video.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-badge" data-ar="استوديو محمد عثمان الإبداعي" data-en="Mohammed Othman Creative Studio">استوديو
+          محمد عثمان الإبداعي</span>
+        <h1 class="hero-title" data-ar="رحلتنا نحو التفرّد" data-en="Our Journey Towards Excellence">رحلتنا نحو التفرّد
+        </h1>
+        <p class="hero-subtitle" data-ar="رحلة تتجاوز التوقعات وتخلق حضورًا استثنائيًا"
+          data-en="A journey that exceeds expectations and creates an exceptional presence">رحلة تتجاوز التوقعات وتخلق
+          حضورًا استثنائيًا</p>
+        <p class="hero-description"
+          data-ar="نمزج بين الخبرة الإبداعية وأدوات التقنية الحديثة لنقدّم لك أعمالًا بصرية متفردة تساعدك في الوصول إلى جمهورك وتحقيق أهدافك بثقة وتأثير."
+          data-en="We blend creative expertise with modern technology tools to deliver unique visual works that help you reach your audience and achieve your goals with confidence and impact.">
+          نمزج بين الخبرة الإبداعية وأدوات التقنية الحديثة لنقدّم لك أعمالًا بصرية متفردة تساعدك في الوصول إلى جمهورك
+          وتحقيق أهدافك بثقة وتأثير.</p>
+        <p class="hero-highlight"
+          data-ar="هنا… تتحول رؤيتك إلى إنتاج أنيق يحمل بصمتك، ويعكس قيمتك في كل لقطة وكل تفصيلة."
+          data-en="Here... your vision transforms into elegant production that carries your signature and reflects your value in every shot and every detail.">
+          هنا… تتحول رؤيتك إلى إنتاج أنيق يحمل بصمتك، ويعكس قيمتك في كل لقطة وكل تفصيلة.</p>
+        <div class="hero-buttons">
+          <a href="services.html" class="btn-primary">
+            <i class="fas fa-rocket"></i>
+            <span data-ar="شاركنا رحلتنا" data-en="Join Our Journey">شاركنا رحلتنا</span>
+          </a>
+          <a href="#" class="btn-secondary">
+            <i class="fas fa-download"></i>
+            <span data-ar="استشعر إبداعنا" data-en="Feel Our Creativity">استشعر إبداعنا</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600" alt="Creative Studio"
+            class="hero-image" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY SECTION -->
+  <section class="story-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge" data-ar="قصتنا" data-en="Our Story">قصتنا</span>
+        <h2 class="section-title" data-ar="سرد قصتنا" data-en="Telling Our Story">سرد قصتنا</h2>
+        <p class="section-subtitle" data-ar="نتواصل بوضوح… ونؤثر بعمق… ونبتكر بجرأة"
+          data-en="We communicate clearly... impact deeply... and innovate boldly">نتواصل بوضوح… ونؤثر بعمق… ونبتكر
+          بجرأة</p>
+      </div>
+
+      <div class="story-content">
+        <div class="story-text-wrapper">
+          <p class="story-text"
+            data-ar="استوديو محمد عثمان الإبداعي هو مساحة تجمع بين الفن الحديث والخبرة الإنتاجية لتطوير حضور بصري متكامل يليق بطموحاتك. ننطلق من فهم عميق لاحتياجات السوق، ونستفيد من أحدث التقنيات الإبداعية لتقديم حلول مخصصة تعزز ظهورك وتترك أثرًا واضحًا لدى جمهورك."
+            data-en="Mohammed Othman Creative Studio is a space that combines modern art and production expertise to develop a comprehensive visual presence worthy of your ambitions. We start from a deep understanding of market needs and leverage the latest creative technologies to provide customized solutions that enhance your visibility and leave a clear impact on your audience.">
+            استوديو محمد عثمان الإبداعي هو مساحة تجمع بين الفن الحديث والخبرة الإنتاجية لتطوير حضور بصري متكامل يليق
+            بطموحاتك. ننطلق من فهم عميق لاحتياجات السوق، ونستفيد من أحدث التقنيات الإبداعية لتقديم حلول مخصصة تعزز ظهورك
+            وتترك أثرًا واضحًا لدى جمهورك.</p>
+
+          <div class="story-highlight-box">
+            <p data-ar="نقدّم منظومة متكاملة من خدمات صناعة المحتوى والإنتاج الإبداعي، تشمل تطوير الهوية البصرية، إنشاء محتوى احترافي، وإدارة المخرجات الرقمية بأسلوب يعكس شخصية مشروعك ويمنحه قوة تنافسية حقيقية."
+              data-en="We offer a comprehensive system of content creation and creative production services, including visual identity development, professional content creation, and digital output management in a style that reflects your project's personality and gives it real competitive power.">
+              نقدّم منظومة متكاملة من خدمات صناعة المحتوى والإنتاج الإبداعي، تشمل تطوير الهوية البصرية، إنشاء محتوى
+              احترافي، وإدارة المخرجات الرقمية بأسلوب يعكس شخصية مشروعك ويمنحه قوة تنافسية حقيقية.</p>
+          </div>
+
+          <p class="story-text"
+            data-ar="هنا… نصنع لك تجربة رقمية متكاملة تبنى على الرؤية، وتتحقق بالإبداع، وتستمر بالنتائج."
+            data-en="Here... we create a comprehensive digital experience for you that is built on vision, achieved through creativity, and sustained by results.">
+            هنا… نصنع لك تجربة رقمية متكاملة تبنى على الرؤية، وتتحقق بالإبداع، وتستمر بالنتائج.</p>
+
+          <div class="story-buttons">
+            <a href="about.html" class="btn-dark">
+              <i class="fas fa-user-tie"></i>
+              <span data-ar="أصل الحكاية" data-en="Our Origin">أصل الحكاية</span>
+            </a>
+            <a href="https://wa.me/966540807398" class="btn-whatsapp" target="_blank">
+              <i class="fab fa-whatsapp"></i>
+              <span data-ar="لنبدأ العمل" data-en="Let's Start">لنبدأ العمل</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600" alt="Our Story" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS SECTION -->
+  <section class="clients-section">
+    <div class="section-container">
+      <div class="clients-header">
+        <span class="section-badge" data-ar="شركاؤنا" data-en="Our Partners">شركاؤنا</span>
+        <h2 class="section-title" data-ar="فخورون بخدمة شركائنا في رحلة التميّز"
+          data-en="Proud to Serve Our Partners on Their Journey to Excellence">فخورون بخدمة شركائنا في رحلة التميّز</h2>
+        <p class="section-subtitle" data-ar="ما نقدمه هو أكثر من خدمة؛ هو شراكة حقيقية تصنع النجاح معًا"
+          data-en="What we offer is more than a service; it's a real partnership that creates success together">ما نقدمه
+          هو أكثر من خدمة؛ هو شراكة حقيقية تصنع النجاح معًا</p>
+      </div>
+
+      <p class="clients-description"
+        data-ar="عملاؤنا ليسوا مجرد عملاء، بل شركاؤنا في التميّز والإبداع. نعتز بثقتهم ونسعى دائمًا لتحقيق رضاهم، وتقديم الحلول التي تعكس رؤيتهم وطموحاتهم، لنساعدهم على الوصول إلى أهدافهم وصناعة حضور متميز يترك أثرًا واضحًا لدى جمهورهم."
+        data-en="Our clients are not just clients, but our partners in excellence and creativity. We cherish their trust and always strive to achieve their satisfaction, providing solutions that reflect their vision and ambitions, helping them reach their goals and create a distinguished presence that leaves a clear impact on their audience.">
+        عملاؤنا ليسوا مجرد عملاء، بل شركاؤنا في التميّز والإبداع. نعتز بثقتهم ونسعى دائمًا لتحقيق رضاهم، وتقديم الحلول
+        التي تعكس رؤيتهم وطموحاتهم، لنساعدهم على الوصول إلى أهدافهم وصناعة حضور متميز يترك أثرًا واضحًا لدى جمهورهم.</p>
+
+      <div class="clients-grid">
+        <div class="client-logo"><span>Client 1</span></div>
+        <div class="client-logo"><span>Client 2</span></div>
+        <div class="client-logo"><span>Client 3</span></div>
+        <div class="client-logo"><span>Client 4</span></div>
+        <div class="client-logo"><span>Client 5</span></div>
+        <div class="client-logo"><span>Client 6</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES SECTION -->
+  <section class="packages-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge" data-ar="باقاتنا" data-en="Our Packages">باقاتنا</span>
+        <h2 class="section-title" data-ar="استثمر في حضورك البصري المميز"
+          data-en="Invest in Your Distinguished Visual Presence">استثمر في حضورك البصري المميز</h2>
+        <p class="section-subtitle" data-ar="انطلق نحو التميّز مع باقاتنا المصمّمة خصيصًا"
+          data-en="Launch towards excellence with our specially designed packages">انطلق نحو التميّز مع باقاتنا المصمّمة
+          خصيصًا</p>
+      </div>
+
+      <div class="packages-intro">
+        <p data-ar="انطلق نحو التميّز مع باقاتنا المصمّمة خصيصًا لتلبية كل احتياجات مشروعك، من الهوية البصرية إلى المحتوى الرقمي، بطريقة احترافية وجذابة."
+          data-en="Launch towards excellence with our packages specially designed to meet all your project needs, from visual identity to digital content, in a professional and attractive way.">
+          انطلق نحو التميّز مع باقاتنا المصمّمة خصيصًا لتلبية كل احتياجات مشروعك، من الهوية البصرية إلى المحتوى الرقمي،
+          بطريقة احترافية وجذابة.</p>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Package 1: الانطلاقة -->
+        <div class="package-card">
+          <div class="package-header">
+            <div class="package-icon"><i class="fas fa-rocket"></i></div>
+            <h3 class="package-name" data-ar="باقة الانطلاقة" data-en="Start Strong Package">باقة الانطلاقة</h3>
+            <p class="package-name-en">Start Strong</p>
+            <p class="package-target" data-ar="للمشاريع الناشئة والأسر المنتجة"
+              data-en="For startups and productive families">للمشاريع الناشئة والأسر المنتجة</p>
+          </div>
+          <div class="package-body">
+            <p class="package-description"
+              data-ar="في استوديو محمد عثمان الإبداعي نؤمن أن الانطباع الأول هو مفتاح النجاح، لذا صُممت باقة الانطلاقة خصيصًا للمشاريع الصغيرة والأسر المنتجة التي تحتاج إلى ظهور قوي وهوية تترك أثرًا لدى العملاء."
+              data-en="At Mohammed Othman Creative Studio, we believe that first impressions are the key to success. The Start Strong package is specially designed for small businesses and productive families that need a strong presence and an identity that leaves an impact on customers.">
+              في استوديو محمد عثمان الإبداعي نؤمن أن الانطباع الأول هو مفتاح النجاح، لذا صُممت باقة الانطلاقة خصيصًا
+              للمشاريع الصغيرة والأسر المنتجة.</p>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> <span data-ar="تصميم شعار احترافي (نموذج واحد)"
+                  data-en="Professional logo design (one model)">تصميم شعار احترافي (نموذج واحد)</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="توفير الخطوط العربية والإنجليزية"
+                  data-en="Arabic and English fonts provided">توفير الخطوط العربية والإنجليزية</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="تصميم كرت شخصي + ورق رسمي"
+                  data-en="Business card + letterhead design">تصميم كرت شخصي + ورق رسمي</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="تصميم ثيم السوشيال ميديا"
+                  data-en="Social media theme design">تصميم ثيم السوشيال ميديا</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="3 بوستات + 5 هايلايت انستقرام"
+                  data-en="3 posts + 5 Instagram highlights">3 بوستات + 5 هايلايت انستقرام</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="فيديو ريلز قصير للانطلاق"
+                  data-en="Short launch reels video">فيديو ريلز قصير للانطلاق</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="4 تعديلات مجانية" data-en="4 free revisions">4 تعديلات
+                  مجانية</span></li>
+            </ul>
+            <div class="package-duration">
+              <i class="fas fa-clock"></i>
+              <span data-ar="مدة التنفيذ: 3 – 5 أيام" data-en="Delivery: 3-5 days">مدة التنفيذ: 3 – 5 أيام</span>
+            </div>
+          </div>
+          <div class="package-footer">
+            <a href="https://wa.me/966540807398" class="package-btn" target="_blank" data-ar="اطلب الآن"
+              data-en="Order Now">اطلب الآن</a>
+          </div>
+        </div>
+
+        <!-- Package 2: النمو -->
+        <div class="package-card featured">
+          <div class="package-header">
+            <div class="package-icon"><i class="fas fa-chart-line"></i></div>
+            <h3 class="package-name" data-ar="باقة النمو" data-en="Growth Plus Package">باقة النمو</h3>
+            <p class="package-name-en">Growth Plus</p>
+            <p class="package-target" data-ar="للمشاريع التي ترغب في تطوير حضورها"
+              data-en="For projects looking to develop their presence">للمشاريع التي ترغب في تطوير حضورها</p>
+          </div>
+          <div class="package-body">
+            <p class="package-description"
+              data-ar="امنح مشروعك دفعة إلى الأمام بهوية مرئية احترافية تساعد جمهورك على تمييزك فورًا. نصمّم لك هوية ترتقي بطموحاتك وتمنحك حضورًا متناسقًا وقويًا."
+              data-en="Give your project a boost with a professional visual identity that helps your audience recognize you immediately. We design an identity that elevates your ambitions and gives you a consistent and strong presence.">
+              امنح مشروعك دفعة إلى الأمام بهوية مرئية احترافية تساعد جمهورك على تمييزك فورًا.</p>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> <span data-ar="تصميم شعار احترافي (نموذجين)"
+                  data-en="Professional logo design (two models)">تصميم شعار احترافي (نموذجين)</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="بروفايل تعريفي للشركة" data-en="Company profile">بروفايل
+                  تعريفي للشركة</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="كافة مستلزمات الاستاتشنري"
+                  data-en="All stationery requirements">كافة مستلزمات الاستاتشنري</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="أيقونات السوشيال ميديا كاملة"
+                  data-en="Complete social media icons">أيقونات السوشيال ميديا كاملة</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="باترن احترافي + بنرات تسويقية"
+                  data-en="Professional pattern + marketing banners">باترن احترافي + بنرات تسويقية</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="موقع إلكتروني بسيط (صفحة واحدة)"
+                  data-en="Simple website (one page)">موقع إلكتروني بسيط (صفحة واحدة)</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="3 تعديلات مجانية" data-en="3 free revisions">3 تعديلات
+                  مجانية</span></li>
+            </ul>
+            <div class="package-duration">
+              <i class="fas fa-clock"></i>
+              <span data-ar="مدة التنفيذ: 5 – 7 أيام" data-en="Delivery: 5-7 days">مدة التنفيذ: 5 – 7 أيام</span>
+            </div>
+          </div>
+          <div class="package-footer">
+            <a href="https://wa.me/966540807398" class="package-btn" target="_blank" data-ar="اطلب الآن"
+              data-en="Order Now">اطلب الآن</a>
+          </div>
+        </div>
+
+        <!-- Package 3: النخبة -->
+        <div class="package-card">
+          <div class="package-header">
+            <div class="package-icon"><i class="fas fa-crown"></i></div>
+            <h3 class="package-name" data-ar="باقة النخبة" data-en="Corporate Elite Package">باقة النخبة</h3>
+            <p class="package-name-en">Corporate Elite</p>
+            <p class="package-target" data-ar="للمؤسسات والمنشآت المتوسطة والكبيرة"
+              data-en="For medium and large enterprises">للمؤسسات والمنشآت المتوسطة والكبيرة</p>
+          </div>
+          <div class="package-body">
+            <p class="package-description"
+              data-ar="تم تصميم باقة النخبة خصيصًا للمؤسسات التي تبحث عن هوية متينة ومتناسقة تعكس قوة علامتها واحترافيتها مع تغطية شاملة لجميع احتياجات المؤسسة."
+              data-en="The Corporate Elite package is specially designed for organizations looking for a solid and consistent identity that reflects the strength and professionalism of their brand with comprehensive coverage of all organizational needs.">
+              تم تصميم باقة النخبة خصيصًا للمؤسسات التي تبحث عن هوية متينة تعكس قوة علامتها واحترافيتها.</p>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> <span data-ar="تصميم شعار احترافي متقن"
+                  data-en="Refined professional logo design">تصميم شعار احترافي متقن</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="بروفايل تعريفي شامل للمؤسسة"
+                  data-en="Comprehensive corporate profile">بروفايل تعريفي شامل للمؤسسة</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="كافة الاستاتشنري + مجلد corporate"
+                  data-en="All stationery + corporate folder">كافة الاستاتشنري + مجلد corporate</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="بنرات تسويقية كبيرة وصغيرة"
+                  data-en="Large and small marketing banners">بنرات تسويقية كبيرة وصغيرة</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="موقع إلكتروني متكامل" data-en="Complete website">موقع
+                  إلكتروني متكامل</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="فيديوهات تسويقية ومحتوى رقمي"
+                  data-en="Marketing videos and digital content">فيديوهات تسويقية ومحتوى رقمي</span></li>
+              <li><i class="fas fa-check"></i> <span data-ar="2 تعديل مجاني" data-en="2 free revisions">2 تعديل
+                  مجاني</span></li>
+            </ul>
+            <div class="package-duration">
+              <i class="fas fa-clock"></i>
+              <span data-ar="مدة التنفيذ: 5 – 7 أيام" data-en="Delivery: 5-7 days">مدة التنفيذ: 5 – 7 أيام</span>
+            </div>
+          </div>
+          <div class="package-footer">
+            <a href="https://wa.me/966540807398" class="package-btn" target="_blank" data-ar="اطلب الآن"
+              data-en="Order Now">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS SECTION -->
+  <section class="stats-section">
+    <div class="stats-bg"></div>
+    <div class="section-container">
+      <div class="stats-header">
+        <span class="section-badge" data-ar="إنجازاتنا" data-en="Our Achievements">إنجازاتنا</span>
+        <h2 class="section-title" data-ar="إنجازاتنا تتحدث عن خبرتنا وإبداعنا"
+          data-en="Our Achievements Speak of Our Expertise and Creativity">إنجازاتنا تتحدث عن خبرتنا وإبداعنا</h2>
+        <p data-ar="في استوديو محمد عثمان الإبداعي، خبرتنا الممتدة لأكثر من 23 سنة تعكس التزامنا بالجودة والإبداع في كل مشروع."
+          data-en="At Mohammed Othman Creative Studio, our experience spanning over 23 years reflects our commitment to quality and creativity in every project.">
+          في استوديو محمد عثمان الإبداعي، خبرتنا الممتدة لأكثر من 23 سنة تعكس التزامنا بالجودة والإبداع في كل مشروع.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="stat-number">+23</div>
+          <div class="stat-label" data-ar="سنة خبرة مهنية" data-en="Years of Experience">سنة خبرة مهنية</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number">+350</div>
+          <div class="stat-label" data-ar="عميل سعيد" data-en="Happy Clients">عميل سعيد</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+          <div class="stat-number">+600</div>
+          <div class="stat-label" data-ar="مشروع منجز" data-en="Completed Projects">مشروع منجز</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-globe"></i></div>
+          <div class="stat-number">+120</div>
+          <div class="stat-label" data-ar="موقع ومتجر إلكتروني" data-en="Websites & E-stores">موقع ومتجر إلكتروني</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-star"></i></div>
+          <div class="stat-number">4.7</div>
+          <div class="stat-label" data-ar="تقييم رضا العملاء" data-en="Customer Satisfaction">تقييم رضا العملاء</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge" data-ar="خدماتنا" data-en="Our Services">خدماتنا</span>
+        <h2 class="section-title" data-ar="مجالات إبداعنا وخدماتنا المتميزة"
+          data-en="Our Creative Fields and Distinguished Services">مجالات إبداعنا وخدماتنا المتميزة</h2>
+      </div>
+
+      <div class="services-intro">
+        <p data-ar="في استوديو محمد عثمان الإبداعي، نقدم أكثر من مجرد خدمة؛ نقدم شراكة حقيقية تصنع النجاح معًا. ندمج بين الفن الحديث والتقنيات المتقدمة لنخلق لك حضورًا بصريًا متفردًا."
+          data-en="At Mohammed Othman Creative Studio, we offer more than just a service; we offer a real partnership that creates success together. We combine modern art and advanced technologies to create a unique visual presence for you.">
+          في استوديو محمد عثمان الإبداعي، نقدم أكثر من مجرد خدمة؛ نقدم شراكة حقيقية تصنع النجاح معًا. ندمج بين الفن
+          الحديث والتقنيات المتقدمة لنخلق لك حضورًا بصريًا متفردًا.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-number">1</div>
+          <div class="service-content">
+            <h3 data-ar="تصميم الهويات البصرية والعلامات التجارية" data-en="Visual Identity & Brand Design">تصميم
+              الهويات البصرية والعلامات التجارية</h3>
+            <p data-ar="ابتكار هويات متكاملة للعلامات التجارية، مع تطبيقها على المطبوعات والمنصات الرقمية بشكل يعكس شخصية وهوية كل مشروع بدقة وفخامة."
+              data-en="Creating comprehensive brand identities, applied to print and digital platforms reflecting each project's personality with precision and elegance.">
+              ابتكار هويات متكاملة للعلامات التجارية، مع تطبيقها على المطبوعات والمنصات الرقمية بشكل يعكس شخصية وهوية كل
+              مشروع بدقة وفخامة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">2</div>
+          <div class="service-content">
+            <h3 data-ar="تجهيزات ما قبل الطباعة ومعالجة ملفات الإنتاج" data-en="Pre-press & Production File Processing">
+              تجهيزات ما قبل الطباعة ومعالجة ملفات الإنتاج</h3>
+            <p data-ar="ضبط الألوان، تجهيز البليت والكليشيهات، وضمان أعلى جودة للطباعة النهائية لمطابع وشركات التغليف."
+              data-en="Color adjustment, plate and cliché preparation, ensuring the highest quality final print for printing presses and packaging companies.">
+              ضبط الألوان، تجهيز البليت والكليشيهات، وضمان أعلى جودة للطباعة النهائية لمطابع وشركات التغليف.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">3</div>
+          <div class="service-content">
+            <h3 data-ar="تصميم وتطوير المواقع الإلكترونية والمتاجر" data-en="Website & E-commerce Development">تصميم
+              وتطوير المواقع الإلكترونية والمتاجر</h3>
+            <p data-ar="مواقع احترافية ومتاجر إلكترونية متجاوبة، مزودة بلوحات تحكم مخصصة، وأنظمة دفع وشحن متكاملة."
+              data-en="Professional responsive websites and e-commerce stores with custom control panels and integrated payment and shipping systems.">
+              مواقع احترافية ومتاجر إلكترونية متجاوبة، مزودة بلوحات تحكم مخصصة، وأنظمة دفع وشحن متكاملة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">4</div>
+          <div class="service-content">
+            <h3 data-ar="التسويق الرقمي وإدارة المحتوى" data-en="Digital Marketing & Content Management">التسويق الرقمي
+              وإدارة المحتوى</h3>
+            <p data-ar="إدارة حملات رقمية متكاملة، إنتاج محتوى بصري ونصي، وتحليل النتائج لزيادة التفاعل والتحويلات."
+              data-en="Comprehensive digital campaign management, visual and text content production, and results analysis to increase engagement and conversions.">
+              إدارة حملات رقمية متكاملة، إنتاج محتوى بصري ونصي، وتحليل النتائج لزيادة التفاعل والتحويلات.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">5</div>
+          <div class="service-content">
+            <h3 data-ar="التصوير الفوتوغرافي والإنتاج المرئي" data-en="Photography & Visual Production">التصوير
+              الفوتوغرافي والإنتاج المرئي</h3>
+            <p data-ar="تصوير منتجات وشركات، وإنتاج فيديوهات دعائية وسينمائية، بأسلوب جذاب ومؤثر يعكس هوية العلامة التجارية."
+              data-en="Product and corporate photography, promotional and cinematic video production in an engaging style reflecting brand identity.">
+              تصوير منتجات وشركات، وإنتاج فيديوهات دعائية وسينمائية، بأسلوب جذاب ومؤثر يعكس هوية العلامة التجارية.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">6</div>
+          <div class="service-content">
+            <h3 data-ar="الطباعة التجارية والتغليف الاحترافي" data-en="Commercial Printing & Professional Packaging">
+              الطباعة التجارية والتغليف الاحترافي</h3>
+            <p data-ar="تنفيذ مطبوعات دعائية ومواد تغليف بخامات عالية الجودة، لضمان مظهر احترافي وحضور بصري قوي."
+              data-en="Executing promotional prints and packaging materials with high-quality materials for a professional appearance and strong visual presence.">
+              تنفيذ مطبوعات دعائية ومواد تغليف بخامات عالية الجودة، لضمان مظهر احترافي وحضور بصري قوي.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">7</div>
+          <div class="service-content">
+            <h3 data-ar="العمارة والتصميم الداخلي" data-en="Architecture & Interior Design">العمارة والتصميم الداخلي
+            </h3>
+            <p data-ar="تصميم مساحات تجارية وسكنية مبتكرة بمخططات ثلاثية الأبعاد، توزيع مدروس للإضاءة والأثاث."
+              data-en="Designing innovative commercial and residential spaces with 3D plans and thoughtful lighting and furniture distribution.">
+              تصميم مساحات تجارية وسكنية مبتكرة بمخططات ثلاثية الأبعاد، توزيع مدروس للإضاءة والأثاث.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">8</div>
+          <div class="service-content">
+            <h3 data-ar="إنتاج الإعلانات والحملات التسويقية" data-en="Ad Production & Marketing Campaigns">إنتاج
+              الإعلانات والحملات التسويقية</h3>
+            <p data-ar="تنفيذ حملات متكاملة تشمل الأفكار الإبداعية، كتابة السيناريو، الإنتاج، والنشر، مع تقارير أداء مفصلة."
+              data-en="Executing comprehensive campaigns including creative ideas, scriptwriting, production, and publishing with detailed performance reports.">
+              تنفيذ حملات متكاملة تشمل الأفكار الإبداعية، كتابة السيناريو، الإنتاج، والنشر، مع تقارير أداء مفصلة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">9</div>
+          <div class="service-content">
+            <h3 data-ar="استراتيجيات العلامات التجارية والاستشارات" data-en="Brand Strategies & Consulting">استراتيجيات
+              العلامات التجارية والاستشارات</h3>
+            <p data-ar="تقديم استشارات تسويقية متخصصة، دراسات تحليلية للسوق والجمهور، صياغة رؤية ورسالة العلامة."
+              data-en="Providing specialized marketing consultations, market and audience analytical studies, and formulating brand vision and mission.">
+              تقديم استشارات تسويقية متخصصة، دراسات تحليلية للسوق والجمهور، صياغة رؤية ورسالة العلامة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">10</div>
+          <div class="service-content">
+            <h3 data-ar="التدريب والتأهيل الاحترافي" data-en="Professional Training & Development">التدريب والتأهيل
+              الاحترافي</h3>
+            <p data-ar="ورش عمل ودورات تطبيقية للمصممين ورواد الأعمال، تشمل التصميم، الهوية، الطباعة، وإدارة المحتوى."
+              data-en="Workshops and practical courses for designers and entrepreneurs, including design, identity, printing, and content management.">
+              ورش عمل ودورات تطبيقية للمصممين ورواد الأعمال، تشمل التصميم، الهوية، الطباعة، وإدارة المحتوى.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="section-container">
+      <div class="cta-content">
+        <h2 class="cta-title" data-ar="كن على تواصل معنا" data-en="Stay Connected With Us">كن على تواصل معنا</h2>
+        <p class="cta-subtitle" data-ar="أخبرنا عن مشروعك بخطوة واحدة بسيطة—ونحن سنتولى الباقي"
+          data-en="Tell us about your project in one simple step—and we'll take care of the rest">أخبرنا عن مشروعك بخطوة
+          واحدة بسيطة—ونحن سنتولى الباقي</p>
+        <p class="cta-description"
+          data-ar="هل لديك فكرة، مشروع، أو تحدٍ تحتاج لحل إبداعي؟ سواء كنت ترغب في تطوير محتوى بصري، إدارة منصاتك الرقمية، إطلاق حملة احترافية، أو إنتاج عمل متكامل… نحن جاهزون لدعمك."
+          data-en="Do you have an idea, project, or challenge that needs a creative solution? Whether you want to develop visual content, manage your digital platforms, launch a professional campaign, or produce a complete work... we're ready to support you.">
+          هل لديك فكرة، مشروع، أو تحدٍ تحتاج لحل إبداعي؟ سواء كنت ترغب في تطوير محتوى بصري، إدارة منصاتك الرقمية، إطلاق
+          حملة احترافية، أو إنتاج عمل متكامل… نحن جاهزون لدعمك.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn-primary">
+            <i class="fas fa-paper-plane"></i>
+            <span data-ar="ابدأ طلبك الآن" data-en="Start Your Request Now">ابدأ طلبك الآن</span>
+          </a>
+          <a href="https://wa.me/966540807398" class="btn-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span data-ar="تواصل فوري" data-en="Instant Contact">تواصل فوري</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT MINI SECTION -->
+  <section class="contact-mini">
+    <div class="section-container">
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-comments"></i></div>
+          <h3 data-ar="احصل على استشارة مجانية" data-en="Get Free Consultation">احصل على استشارة مجانية</h3>
+          <p data-ar="نحن جاهزون للإجابة على جميع استفساراتك ومساعدتك في اتخاذ القرار الصحيح."
+            data-en="We're ready to answer all your inquiries and help you make the right decision.">نحن جاهزون للإجابة
+            على جميع استفساراتك ومساعدتك في اتخاذ القرار الصحيح.</p>
+          <a href="contact.html" class="btn-primary" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-rocket"></i></div>
+          <h3 data-ar="جاهز للانطلاق؟" data-en="Ready to Launch?">جاهز للانطلاق؟</h3>
+          <p data-ar="إذا كنت تبحث عن نقلة جديدة في حضورك الرقمي، نحن مستعدون لتحويل رؤيتك إلى واقع."
+            data-en="If you're looking for a new leap in your digital presence, we're ready to turn your vision into reality.">
+            إذا كنت تبحث عن نقلة جديدة في حضورك الرقمي، نحن مستعدون لتحويل رؤيتك إلى واقع.</p>
+          <a href="services.html" class="btn-primary" data-ar="استكشف خدماتنا" data-en="Explore Services">استكشف
+            خدماتنا</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fab fa-whatsapp"></i></div>
+          <h3 data-ar="اتصال مباشر عبر الواتساب" data-en="Direct WhatsApp Contact">اتصال مباشر عبر الواتساب</h3>
+          <p data-ar="تود التحدث مباشرة أو الحصول على استشارة سريعة؟ يسعدنا التواصل معك."
+            data-en="Want to talk directly or get a quick consultation? We'd love to connect with you.">تود التحدث
+            مباشرة أو الحصول على استشارة سريعة؟ يسعدنا التواصل معك.</p>
+          <a href="https://wa.me/966540807398" class="btn-primary" target="_blank" data-ar="تواصل واتساب"
+            data-en="WhatsApp">تواصل واتساب</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <h3 data-ar="استوديو محمد عثمان الإبداعي" data-en="Mohammed Othman Creative Studio">استوديو محمد عثمان
+            الإبداعي</h3>
+          <p data-ar="خبرتنا الطويلة، مشاريعنا المتعددة، عملاؤنا المميزون، وجودة خدماتنا… كل رقم وكل مشروع يحكي قصة نجاح استوديو محمد عثمان الإبداعي."
+            data-en="Our long experience, multiple projects, distinguished clients, and quality of services... every number and every project tells a success story of Mohammed Othman Creative Studio.">
+            خبرتنا الطويلة، مشاريعنا المتعددة، عملاؤنا المميزون، وجودة خدماتنا… كل رقم وكل مشروع يحكي قصة نجاح استوديو
+            محمد عثمان الإبداعي.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/moh.creativestudio/" target="_blank" class="social-icon"><i
+                class="fab fa-instagram"></i></a>
+            <a href="https://x.com/MohamedCre61023" target="_blank" class="social-icon"><i
+                class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/mohcreativestudio/" target="_blank" class="social-icon"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/mohcreativestudio" target="_blank" class="social-icon"><i
+                class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+            <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+            <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-ar="المزيد" data-en="More">المزيد</h4>
+          <ul>
+            <li><a href="methodology.html" data-ar="منهجنا" data-en="Methodology">منهجنا</a></li>
+            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+            <li><a href="#" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a></li>
+            <li><a href="#" data-ar="الشروط والأحكام" data-en="Terms & Conditions">الشروط والأحكام</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@mostudio.sa</li>
+            <li><a href="tel:+966540807398"><i class="fas fa-phone"></i> +966 54 080 7398</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> <span data-ar="المملكة العربية السعودية"
+                data-en="Saudi Arabia">المملكة العربية السعودية</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-ar="© 2010 استوديو محمد عثمان الإبداعي. جميع الحقوق محفوظة."
+          data-en="© 2010 Mohammed Othman Creative Studio. All rights reserved.">© 2010 استوديو محمد عثمان الإبداعي.
+          جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULLSCREEN MENU -->
+  <div class="fullscreen-menu" id="fullscreenMenu">
+    <button class="menu-close" id="menuClose" data-ar="إغلاق" data-en="Close">إغلاق</button>
+    <div class="menu-content">
+      <div class="menu-logo">
+        <img src="assets/images/logo.png" alt="Logo" />
+        <div class="menu-logo-text" data-ar="استوديو محمد عثمان الإبداعي" data-en="Mohammed Othman Creative Studio">
+          استوديو محمد عثمان الإبداعي</div>
+        <div class="menu-logo-subtext" data-ar="للحلول الإبداعية" data-en="Creative Solutions">للحلول الإبداعية</div>
+      </div>
+      <nav class="menu-nav">
+        <ul>
+          <li><a href="index.html" class="active" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+          <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+          <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+          <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+          <li><a href="methodology.html" data-ar="منهجنا" data-en="Methodology">منهجنا</a></li>
+          <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <div class="menu-social">
+        <a href="https://www.instagram.com/moh.creativestudio/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/MohamedCre61023" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/in/mohcreativestudio/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/mohcreativestudio" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://wa.me/966540807398" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a href="https://wa.me/966540807398" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
